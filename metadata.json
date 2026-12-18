@@ -1,0 +1,6 @@
+{
+  "name": "Vân Hán — Học Tiếng Trung Nhập Môn",
+  "description": "Ứng dụng học tiếng Trung Quốc HSK 1 dành cho người mới bắt đầu với phòng luyện thanh điệu, thẻ từ vựng Hán-Việt, bảng viết chữ Hán và hội thoại thực tế.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
